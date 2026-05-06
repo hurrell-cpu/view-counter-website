@@ -1,0 +1,96 @@
+[
+  {
+    "key": "group_vc_doc_fields",
+    "title": "Doc Content",
+    "fields": [
+      {
+        "key": "field_vc_doc_excerpt",
+        "label": "Short Description",
+        "name": "doc_excerpt",
+        "type": "textarea",
+        "rows": 2,
+        "instructions": "One-line summary shown in the docs index and below the title."
+      },
+      {
+        "key": "field_vc_doc_icon",
+        "label": "Icon SVG",
+        "name": "doc_icon",
+        "type": "textarea",
+        "rows": 2,
+        "instructions": "SVG inner elements for the docs index card icon. Leave blank for default file icon."
+      },
+      {
+        "key": "field_vc_doc_sections",
+        "label": "Sections",
+        "name": "doc_sections",
+        "type": "repeater",
+        "layout": "block",
+        "button_label": "Add Section",
+        "sub_fields": [
+          {
+            "key": "field_vc_doc_section_title",
+            "label": "Section Title",
+            "name": "section_title",
+            "type": "text",
+            "instructions": "Used as h2 heading and in the on-page table of contents."
+          },
+          {
+            "key": "field_vc_doc_section_content",
+            "label": "Content",
+            "name": "section_content",
+            "type": "wysiwyg",
+            "toolbar": "full",
+            "media_upload": 1,
+            "instructions": "Rich text content. Use the code button for inline code, and Preformatted (pre) for code blocks."
+          },
+          {
+            "key": "field_vc_doc_callout_type",
+            "label": "Callout Type",
+            "name": "callout_type",
+            "type": "select",
+            "choices": {
+              "": "None",
+              "info": "Info (purple)",
+              "tip": "Tip (green)",
+              "warning": "Warning (amber)"
+            },
+            "default_value": "",
+            "instructions": "Optional callout box shown after this section's content."
+          },
+          {
+            "key": "field_vc_doc_callout_text",
+            "label": "Callout Text",
+            "name": "callout_text",
+            "type": "wysiwyg",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "conditional_logic": [
+              [
+                {
+                  "field": "field_vc_doc_callout_type",
+                  "operator": "!=",
+                  "value": ""
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "post_type",
+          "operator": "==",
+          "value": "vc_doc"
+        }
+      ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true
+  }
+]

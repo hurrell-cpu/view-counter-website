@@ -1,0 +1,191 @@
+{
+    "key": "group_vc_doc_fields",
+    "title": "Doc Content",
+    "fields": [
+        {
+            "key": "field_vc_doc_excerpt",
+            "label": "Short Description",
+            "name": "doc_excerpt",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "One-line summary shown in the docs index and below the title.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 2,
+            "default_value": "",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_vc_doc_icon",
+            "label": "Icon SVG",
+            "name": "doc_icon",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "SVG inner elements for the docs index card icon. Leave blank for default file icon.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 2,
+            "default_value": "",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_vc_doc_sections",
+            "label": "Sections",
+            "name": "doc_sections",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "button_label": "Add Section",
+            "min": 0,
+            "max": 0,
+            "rows_per_page": 20,
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_vc_doc_section_title",
+                    "label": "Section Title",
+                    "name": "section_title",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Used as h2 heading and in the on-page table of contents.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_vc_doc_sections"
+                },
+                {
+                    "key": "field_vc_doc_section_content",
+                    "label": "Content",
+                    "name": "section_content",
+                    "aria-label": "",
+                    "type": "wysiwyg",
+                    "instructions": "Rich text content. Use the code button for inline code, and Preformatted (pre) for code blocks.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "toolbar": "full",
+                    "media_upload": 1,
+                    "tabs": "all",
+                    "default_value": "",
+                    "delay": 0,
+                    "parent_repeater": "field_vc_doc_sections"
+                },
+                {
+                    "key": "field_vc_doc_callout_type",
+                    "label": "Callout Type",
+                    "name": "callout_type",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "Optional callout box shown after this section's content.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "": "None",
+                        "info": "Info (purple)",
+                        "tip": "Tip (green)",
+                        "warning": "Warning (amber)"
+                    },
+                    "default_value": false,
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "ui": 0,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "return_format": "value",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_vc_doc_sections"
+                },
+                {
+                    "key": "field_vc_doc_callout_text",
+                    "label": "Callout Text",
+                    "name": "callout_text",
+                    "aria-label": "",
+                    "type": "wysiwyg",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_vc_doc_callout_type",
+                                "operator": "!=",
+                                "value": ""
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "tabs": "all",
+                    "default_value": "",
+                    "delay": 0,
+                    "parent_repeater": "field_vc_doc_sections"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "vc_doc"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [],
+    "active": true,
+    "description": "",
+    "show_in_rest": false,
+    "display_title": "",
+    "modified": 1773125574
+}

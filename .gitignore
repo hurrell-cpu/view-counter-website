@@ -1,0 +1,35 @@
+# Ignore WordPress core
+/*
+!.gitignore
+!wp-content/
+
+# Ignore everything in wp-content by default
+wp-content/*
+!wp-content/themes/
+!wp-content/plugins/
+
+# Track custom website theme
+wp-content/themes/*
+!wp-content/themes/view-counter-wp/
+
+# Track only custom website plugins
+wp-content/plugins/*
+!wp-content/plugins/ai-internal-linking/
+!wp-content/plugins/lemon-squeezy/
+
+# Optional: keep product plugin out of website repo
+wp-content/plugins/view-counter/
+
+# Ignore uploads/cache/backups
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup*/
+wp-content/backups*/
+
+# Ignore common junk
+.DS_Store
+node_modules/
+*.sql
+*.zip
+*.tar.gz

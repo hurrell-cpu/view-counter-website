@@ -1,0 +1,695 @@
+[
+  {
+    "key": "group_vc_landing_page",
+    "title": "Landing Page",
+    "fields": [
+      {
+        "key": "field_vc_hero_tab",
+        "label": "Hero",
+        "type": "tab"
+      },
+      {
+        "key": "field_vc_hero_badge",
+        "label": "Badge Text",
+        "name": "hero_badge",
+        "type": "text",
+        "default_value": "Now in public beta"
+      },
+      {
+        "key": "field_vc_hero_heading",
+        "label": "Heading",
+        "name": "hero_heading",
+        "type": "text",
+        "default_value": "Know what's {highlight}working.{/highlight} Skip the guesswork.",
+        "instructions": "Wrap text in {highlight}...{/highlight} for purple emphasis."
+      },
+      {
+        "key": "field_vc_hero_subheading",
+        "label": "Subheading",
+        "name": "hero_subheading",
+        "type": "textarea",
+        "rows": 3,
+        "default_value": "Privacy-first view tracking for WordPress. See which content performs — without external scripts, third-party tracking, or complex analytics stacks."
+      },
+      {
+        "key": "field_vc_hero_primary_cta_text",
+        "label": "Primary CTA Text",
+        "name": "hero_primary_cta_text",
+        "type": "text",
+        "default_value": "Download Free Plugin"
+      },
+      {
+        "key": "field_vc_hero_primary_cta_url",
+        "label": "Primary CTA URL",
+        "name": "hero_primary_cta_url",
+        "type": "url"
+      },
+      {
+        "key": "field_vc_hero_secondary_cta_text",
+        "label": "Secondary CTA Text",
+        "name": "hero_secondary_cta_text",
+        "type": "text",
+        "default_value": "See Features"
+      },
+      {
+        "key": "field_vc_hero_secondary_cta_url",
+        "label": "Secondary CTA URL",
+        "name": "hero_secondary_cta_url",
+        "type": "url",
+        "default_value": "#features"
+      },
+      {
+        "key": "field_vc_hero_note",
+        "label": "Note Text",
+        "name": "hero_note",
+        "type": "text",
+        "default_value": "Free forever. Pro plans from $59/year."
+      },
+      {
+        "key": "field_vc_social_tab",
+        "label": "Social Proof",
+        "type": "tab"
+      },
+      {
+        "key": "field_vc_social_label",
+        "label": "Section Label",
+        "name": "social_proof_label",
+        "type": "text",
+        "default_value": "Trusted by WordPress teams worldwide"
+      },
+      {
+        "key": "field_vc_social_logos",
+        "label": "Logos",
+        "name": "social_proof_logos",
+        "type": "repeater",
+        "sub_fields": [
+          {
+            "key": "field_vc_social_logo_name",
+            "label": "Name",
+            "name": "name",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "key": "field_vc_features_tab",
+        "label": "Features",
+        "type": "tab"
+      },
+      {
+        "key": "field_vc_features_label",
+        "label": "Section Label",
+        "name": "features_label",
+        "type": "text",
+        "default_value": "Features"
+      },
+      {
+        "key": "field_vc_features_title",
+        "label": "Section Title",
+        "name": "features_title",
+        "type": "text",
+        "default_value": "Everything you need. Nothing you don't."
+      },
+      {
+        "key": "field_vc_features_subtitle",
+        "label": "Section Subtitle",
+        "name": "features_subtitle",
+        "type": "textarea",
+        "rows": 2,
+        "default_value": "Focused view intelligence for WordPress — no bloat, no external dependencies, no compromises on privacy."
+      },
+      {
+        "key": "field_vc_features_items",
+        "label": "Features",
+        "name": "features",
+        "type": "repeater",
+        "layout": "block",
+        "sub_fields": [
+          {
+            "key": "field_vc_feature_icon",
+            "label": "Icon SVG",
+            "name": "icon_svg",
+            "type": "textarea",
+            "rows": 2,
+            "instructions": "Paste SVG path content (inner elements only, not the wrapping svg tag)."
+          },
+          {
+            "key": "field_vc_feature_title",
+            "label": "Title",
+            "name": "title",
+            "type": "text"
+          },
+          {
+            "key": "field_vc_feature_description",
+            "label": "Description",
+            "name": "description",
+            "type": "textarea",
+            "rows": 3
+          }
+        ]
+      },
+      {
+        "key": "field_vc_how_tab",
+        "label": "How It Works",
+        "type": "tab"
+      },
+      {
+        "key": "field_vc_how_label",
+        "label": "Section Label",
+        "name": "how_label",
+        "type": "text",
+        "default_value": "How It Works"
+      },
+      {
+        "key": "field_vc_how_title",
+        "label": "Section Title",
+        "name": "how_title",
+        "type": "text",
+        "default_value": "Up and running in under two minutes"
+      },
+      {
+        "key": "field_vc_how_subtitle",
+        "label": "Section Subtitle",
+        "name": "how_subtitle",
+        "type": "textarea",
+        "rows": 2,
+        "default_value": "Install, activate, and start seeing results. No configuration required — but plenty of control when you want it."
+      },
+      {
+        "key": "field_vc_how_steps",
+        "label": "Steps",
+        "name": "steps",
+        "type": "repeater",
+        "layout": "table",
+        "sub_fields": [
+          {
+            "key": "field_vc_step_title",
+            "label": "Title",
+            "name": "title",
+            "type": "text"
+          },
+          {
+            "key": "field_vc_step_description",
+            "label": "Description",
+            "name": "description",
+            "type": "textarea",
+            "rows": 2
+          }
+        ]
+      },
+      {
+        "key": "field_vc_highlight_tab",
+        "label": "Feature Highlight",
+        "type": "tab"
+      },
+      {
+        "key": "field_vc_highlight_label",
+        "label": "Section Label",
+        "name": "highlight_label",
+        "type": "text",
+        "default_value": "Reporting"
+      },
+      {
+        "key": "field_vc_highlight_title",
+        "label": "Title",
+        "name": "highlight_title",
+        "type": "text",
+        "default_value": "Content intelligence that actually helps"
+      },
+      {
+        "key": "field_vc_highlight_description",
+        "label": "Description",
+        "name": "highlight_description",
+        "type": "textarea",
+        "rows": 3,
+        "default_value": "See which posts drive engagement, spot trending content before it peaks, and share performance data with your team — all without leaving WordPress."
+      },
+      {
+        "key": "field_vc_highlight_checklist",
+        "label": "Checklist",
+        "name": "highlight_checklist",
+        "type": "repeater",
+        "layout": "table",
+        "sub_fields": [
+          {
+            "key": "field_vc_checklist_item",
+            "label": "Item",
+            "name": "item",
+            "type": "text"
+          },
+          {
+            "key": "field_vc_checklist_pro",
+            "label": "Pro Badge",
+            "name": "pro_badge",
+            "type": "true_false",
+            "default_value": 0
+          }
+        ]
+      },
+      {
+        "key": "field_vc_highlight_cta_text",
+        "label": "CTA Text",
+        "name": "highlight_cta_text",
+        "type": "text",
+        "default_value": "Explore Pro →"
+      },
+      {
+        "key": "field_vc_highlight_cta_url",
+        "label": "CTA URL",
+        "name": "highlight_cta_url",
+        "type": "url",
+        "default_value": "#pricing"
+      },
+      {
+        "key": "field_vc_highlight_card_title",
+        "label": "Card Title",
+        "name": "highlight_card_title",
+        "type": "text",
+        "default_value": "Top Content — Last 30 Days"
+      },
+      {
+        "key": "field_vc_highlight_posts",
+        "label": "Top Posts",
+        "name": "highlight_posts",
+        "type": "repeater",
+        "layout": "table",
+        "sub_fields": [
+          {
+            "key": "field_vc_hl_post_title",
+            "label": "Title",
+            "name": "title",
+            "type": "text"
+          },
+          {
+            "key": "field_vc_hl_post_views",
+            "label": "Views",
+            "name": "views",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "key": "field_vc_highlight_stat_label",
+        "label": "Floating Stat Label",
+        "name": "highlight_stat_label",
+        "type": "text",
+        "default_value": "This Week"
+      },
+      {
+        "key": "field_vc_highlight_stat_value",
+        "label": "Floating Stat Value",
+        "name": "highlight_stat_value",
+        "type": "text",
+        "default_value": "3,412"
+      },
+      {
+        "key": "field_vc_highlight_stat_change",
+        "label": "Floating Stat Change",
+        "name": "highlight_stat_change",
+        "type": "text",
+        "default_value": "↑ 18.3% vs last week"
+      },
+      {
+        "key": "field_vc_pricing_tab",
+        "label": "Pricing",
+        "type": "tab"
+      },
+      {
+        "key": "field_vc_pricing_label",
+        "label": "Section Label",
+        "name": "pricing_label",
+        "type": "text",
+        "default_value": "Pricing"
+      },
+      {
+        "key": "field_vc_pricing_title",
+        "label": "Section Title",
+        "name": "pricing_title",
+        "type": "text",
+        "default_value": "Start free. Upgrade when you're ready."
+      },
+      {
+        "key": "field_vc_pricing_subtitle",
+        "label": "Section Subtitle",
+        "name": "pricing_subtitle",
+        "type": "textarea",
+        "rows": 2,
+        "default_value": "Core tracking is free forever. Pro unlocks advanced reporting, scheduled exports, and agency tools."
+      },
+      {
+        "key": "field_vc_pricing_plans",
+        "label": "Plans",
+        "name": "pricing_plans",
+        "type": "repeater",
+        "layout": "block",
+        "sub_fields": [
+          {
+            "key": "field_vc_plan_name",
+            "label": "Plan Name",
+            "name": "name",
+            "type": "text"
+          },
+          {
+            "key": "field_vc_plan_description",
+            "label": "Description",
+            "name": "description",
+            "type": "text"
+          },
+          {
+            "key": "field_vc_plan_price",
+            "label": "Price",
+            "name": "price",
+            "type": "text",
+            "instructions": "e.g. $0, $59, $299"
+          },
+          {
+            "key": "field_vc_plan_period",
+            "label": "Period",
+            "name": "period",
+            "type": "text",
+            "instructions": "e.g. 'Free forever', 'per year · 1 site'"
+          },
+          {
+            "key": "field_vc_plan_featured",
+            "label": "Featured (Most Popular)",
+            "name": "is_featured",
+            "type": "true_false",
+            "default_value": 0
+          },
+          {
+            "key": "field_vc_plan_badge",
+            "label": "Badge Text",
+            "name": "badge_text",
+            "type": "text",
+            "instructions": "e.g. 'Most Popular'. Leave blank for no badge."
+          },
+          {
+            "key": "field_vc_plan_cta_text",
+            "label": "CTA Text",
+            "name": "cta_text",
+            "type": "text"
+          },
+          {
+            "key": "field_vc_plan_cta_url",
+            "label": "CTA URL",
+            "name": "cta_url",
+            "type": "url"
+          },
+          {
+            "key": "field_vc_plan_cta_style",
+            "label": "CTA Style",
+            "name": "cta_style",
+            "type": "select",
+            "choices": {
+              "primary": "Primary (Purple)",
+              "secondary": "Secondary (Outline)"
+            },
+            "default_value": "secondary"
+          },
+          {
+            "key": "field_vc_plan_features",
+            "label": "Features",
+            "name": "features",
+            "type": "repeater",
+            "layout": "table",
+            "sub_fields": [
+              {
+                "key": "field_vc_plan_feature_text",
+                "label": "Text",
+                "name": "text",
+                "type": "text"
+              },
+              {
+                "key": "field_vc_plan_feature_included",
+                "label": "Included",
+                "name": "included",
+                "type": "true_false",
+                "default_value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "field_vc_testimonials_tab",
+        "label": "Testimonials",
+        "type": "tab"
+      },
+      {
+        "key": "field_vc_testimonials_label",
+        "label": "Section Label",
+        "name": "testimonials_label",
+        "type": "text",
+        "default_value": "Testimonials"
+      },
+      {
+        "key": "field_vc_testimonials_title",
+        "label": "Section Title",
+        "name": "testimonials_title",
+        "type": "text",
+        "default_value": "What early users are saying"
+      },
+      {
+        "key": "field_vc_testimonials",
+        "label": "Testimonials",
+        "name": "testimonials",
+        "type": "repeater",
+        "layout": "block",
+        "sub_fields": [
+          {
+            "key": "field_vc_testimonial_stars",
+            "label": "Stars (1-5)",
+            "name": "stars",
+            "type": "number",
+            "min": 1,
+            "max": 5,
+            "default_value": 5
+          },
+          {
+            "key": "field_vc_testimonial_quote",
+            "label": "Quote",
+            "name": "quote",
+            "type": "textarea",
+            "rows": 3
+          },
+          {
+            "key": "field_vc_testimonial_name",
+            "label": "Name",
+            "name": "name",
+            "type": "text"
+          },
+          {
+            "key": "field_vc_testimonial_role",
+            "label": "Role",
+            "name": "role",
+            "type": "text"
+          },
+          {
+            "key": "field_vc_testimonial_initials",
+            "label": "Initials",
+            "name": "initials",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "key": "field_vc_final_cta_tab",
+        "label": "Final CTA",
+        "type": "tab"
+      },
+      {
+        "key": "field_vc_cta_title",
+        "label": "Title",
+        "name": "cta_title",
+        "type": "text",
+        "default_value": "Start knowing what's working. Install in under a minute."
+      },
+      {
+        "key": "field_vc_cta_description",
+        "label": "Description",
+        "name": "cta_description",
+        "type": "textarea",
+        "rows": 2,
+        "default_value": "Join thousands of WordPress publishers who track content performance the privacy-first way."
+      },
+      {
+        "key": "field_vc_cta_button_text",
+        "label": "Button Text",
+        "name": "cta_button_text",
+        "type": "text",
+        "default_value": "Download View Counter — Free"
+      },
+      {
+        "key": "field_vc_cta_button_url",
+        "label": "Button URL",
+        "name": "cta_button_url",
+        "type": "url"
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "page_template",
+          "operator": "==",
+          "value": "template-landing.php"
+        }
+      ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true
+  },
+  {
+    "key": "group_vc_options",
+    "title": "ViewCounter Global Settings",
+    "fields": [
+      {
+        "key": "field_vc_opt_nav_tab",
+        "label": "Navigation",
+        "type": "tab"
+      },
+      {
+        "key": "field_vc_opt_nav_links",
+        "label": "Nav Links",
+        "name": "nav_links",
+        "type": "repeater",
+        "layout": "table",
+        "sub_fields": [
+          {
+            "key": "field_vc_opt_nav_label",
+            "label": "Label",
+            "name": "label",
+            "type": "text"
+          },
+          {
+            "key": "field_vc_opt_nav_url",
+            "label": "URL",
+            "name": "url",
+            "type": "url"
+          },
+          {
+            "key": "field_vc_opt_nav_cta",
+            "label": "Is CTA Button",
+            "name": "is_cta",
+            "type": "true_false",
+            "default_value": 0
+          }
+        ]
+      },
+      {
+        "key": "field_vc_opt_footer_tab",
+        "label": "Footer",
+        "type": "tab"
+      },
+      {
+        "key": "field_vc_opt_footer_tagline",
+        "label": "Footer Tagline",
+        "name": "footer_tagline",
+        "type": "textarea",
+        "rows": 2,
+        "default_value": "Privacy-first view tracking for WordPress. Your content, your data, your dashboard."
+      },
+      {
+        "key": "field_vc_opt_footer_columns",
+        "label": "Footer Columns",
+        "name": "footer_columns",
+        "type": "repeater",
+        "layout": "block",
+        "sub_fields": [
+          {
+            "key": "field_vc_opt_footer_col_heading",
+            "label": "Heading",
+            "name": "heading",
+            "type": "text"
+          },
+          {
+            "key": "field_vc_opt_footer_col_links",
+            "label": "Links",
+            "name": "links",
+            "type": "repeater",
+            "layout": "table",
+            "sub_fields": [
+              {
+                "key": "field_vc_opt_footer_link_label",
+                "label": "Label",
+                "name": "label",
+                "type": "text"
+              },
+              {
+                "key": "field_vc_opt_footer_link_url",
+                "label": "URL",
+                "name": "url",
+                "type": "url"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "field_vc_opt_footer_copyright",
+        "label": "Copyright Text",
+        "name": "footer_copyright",
+        "type": "text",
+        "default_value": "View Counter. All rights reserved."
+      },
+      {
+        "key": "field_vc_opt_footer_legal",
+        "label": "Legal Links",
+        "name": "footer_legal_links",
+        "type": "repeater",
+        "layout": "table",
+        "sub_fields": [
+          {
+            "key": "field_vc_opt_legal_label",
+            "label": "Label",
+            "name": "label",
+            "type": "text"
+          },
+          {
+            "key": "field_vc_opt_legal_url",
+            "label": "URL",
+            "name": "url",
+            "type": "url"
+          }
+        ]
+      },
+      {
+        "key": "field_vc_opt_global_tab",
+        "label": "Global",
+        "type": "tab"
+      },
+      {
+        "key": "field_vc_opt_download_url",
+        "label": "Plugin Download URL",
+        "name": "download_url",
+        "type": "url",
+        "instructions": "Used as the default download link throughout the site."
+      },
+      {
+        "key": "field_vc_opt_pro_url",
+        "label": "Pro Plans URL",
+        "name": "pro_url",
+        "type": "url",
+        "instructions": "Used as the default pro/upgrade link."
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "options_page",
+          "operator": "==",
+          "value": "viewcounter-settings"
+        }
+      ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true
+  }
+]
